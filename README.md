@@ -10,6 +10,7 @@ Any questions not addressed in the pdf paper will likely have answers in the att
 
 
 **Viiewing Instructions**
+
 As Stated previously, the pdf file is the most digestible summary of my work. The html print of the RMD file works as a good secondary reference for calculations. 
 
 If you wish to view the raw Rmd file in R studio, make sure to download all the attached csv files and store them in the same file destination as the rmd file. Set the R session to "source file location" and everything should run smoothly. Otherwise you may have to change some of the code that pulls the csv information. 
